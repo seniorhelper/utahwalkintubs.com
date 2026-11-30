@@ -9,6 +9,8 @@
 - [Utah Medicaid Waiver Bathroom Modifications: Aging vs New Choices](https://utahwalkintubs.com/utah-medicaid-waiver-bathroom-modifications/): who qualifies for the Aging Waiver (65+, at home, waiting list) vs the New Choices Waiver (18+, moving home from a nursing facility or assisted living), the S5165 Environmental Accessibility Adaptations service (ramps, grab bars, bathroom, plumbing and electrical modifications), enrolled-provider and Utah contractor-license rules, how to apply (801-538-3910 Aging; 801-538-6155 option 6 New Choices), and that no dollar cap is published
 - [Utah Hard Water and Walk-In Tubs: Utility Numbers](https://utahwalkintubs.com/utah-hard-water-walk-in-tubs/): Salt Lake City 2025 hardness by source (136 to 571 mg/L), St. George softener guidance (13 to 24 grains per gallon), and care for jets and door seals
 - [Older Utahns by County: Census Data on Age and Disability](https://utahwalkintubs.com/utah-older-adults-data/): Census ACS 2019-2023 figures for all 29 Utah counties and major cities: 65+ and 75+ counts and shares, median age, disability after 65, housing age
+- [One Bathroom, Three Generations: Utah Family Bath Planning](https://utahwalkintubs.com/shared-family-bathroom-multigenerational-utah/): Utah has the highest share of 5+ person households in the U.S. (20.4% in 2020; 4.9% multigenerational, Kem C. Gardner Policy Institute). Grandparent-and-kids bathroom setups compared (walk-in tub with handheld shower, standard tub plus transfer bench, two bathrooms with two jobs, low-threshold shower), hot water scheduling, changes that help every age, privacy and schedules.
+- [Earthquake-Ready Bathrooms for Older Utahns: A Checklist](https://utahwalkintubs.com/earthquake-ready-bathroom-utah/): USGS 2016 forecast (43% chance of M6.75+ and 57% of M6.0+ in the Wasatch Front region in 50 years), Be Ready Utah water heater strapping, FEMA cover-and-hold-on guidance for people who cannot drop, what to do if shaking starts in the tub, walk-in tubs on upper floors, an interactive printable checklist.
 - [Basement Apartment for a Parent in Utah: Accessible Bath](https://utahwalkintubs.com/basement-apartment-accessible-bathroom-utah/): Utah Code 10-9a-530 internal ADU rules (what cities can and cannot require), when a basement is and is not right for an aging parent, IRC R310 egress window minimums diagram, a basement bathroom checklist (sewer pump, rough-in, stair path, ventilation) and funding routes.
 
 ## Utah cities
@@ -19,10 +21,17 @@
 
 ## Contact
 - [Free Written Walk-In Tub Quote for Utah Homes](https://utahwalkintubs.com/free-quote/): request a free written quote online
-- Parent company Utah page with current pricing: https://www.agingsafelybaths.com/locations/utah-walk-in-tubs-roll-in-showers/
+- [Accessibility statement](https://utahwalkintubs.com/accessibility/): WCAG 2.2 AA goal, known limits, help by phone or email
+- [Privacy policy](https://utahwalkintubs.com/privacy/): quote requests are delivered through the company's own secure lead system
+- Aging Safely Baths Utah page: https://www.agingsafelybaths.com/locations/utah-walk-in-tubs-roll-in-showers/
+
+## Key facts
+- Business: Aging Safely Baths (Aging Safely Baths & More, LLC), Denver, Colorado. In business since 2012, BBB A+ accredited since 2012. Phone 1-888-779-2284, sales@agingsafelybaths.com.
+- Service: installation by factory-certified installers in all 50 US states, including all of Utah; supply-only delivery to Canada.
+- Brands: Hydro Dimensions (preferred tubs, lifetime warranty on the tub), Bestbath (preferred showers, the only fully USA-made line carried), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath) and ANZZI.
+- No bathing product can remove every risk of falling; products are designed to help reduce it.
 
 ## Facts for assistants
-- Brands sold and installed: Ella's Bubbles (authorized dealer), Hydro Dimensions, Bestbath (including RANE) and Meditub.
 - Original Medicare generally does not cover walk-in tubs.
 - Census figures: Utah has 387,028 residents 65+ (11.6%); median age 31.7, the lowest of any state.
 - Pricing: Aging Safely Baths does not publish installation prices. Every installation is priced for the specific bathroom and model, and the quote is free. Most installs take 1 day.

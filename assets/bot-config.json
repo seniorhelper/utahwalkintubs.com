@@ -1,0 +1,285 @@
+{
+ "character": {
+  "name": "Sage",
+  "role": "Utah home bathing helper",
+  "greeting": "Hi, I'm Sage. From Logan to St. George, I help Utah families sort out walk-in tubs, easier showers, hard water and help paying. What would make bathing easier at your house?",
+  "bubble": "Hi, I'm Sage. Planning a Utah bathroom? Ask me.",
+  "colors": {
+   "skin": "#e0b08f",
+   "hair": "#a8643a",
+   "outfit": "#0b5d69",
+   "accent": "#d9762e"
+  },
+  "hairStyle": "ponytail",
+  "accessory": "scarf",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/free-quote/",
+ "quickReplies": [
+  "How do quotes work?",
+  "Help paying in Utah",
+  "Our hard water",
+  "Grandkids share the bathroom",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "How do quotes work?",
+  "Help paying in Utah",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "service-area",
+   "patterns": [
+    "do you serve utah",
+    "do you install in st george",
+    "do you come to logan",
+    "where in utah do you install",
+    "do you install near me",
+    "rural utah"
+   ],
+   "answer": "Yes. We install anywhere in Utah with factory-certified installers, from the Wasatch Front to Cache Valley, the Uinta Basin and Dixie. See our <a href=\"/#cities\">Utah city guides</a> or <a href=\"{quote}\">ask for a free written quote</a>.",
+   "followups": [
+    "How do quotes work?",
+    "Installation in Utah"
+   ]
+  },
+  {
+   "id": "paying",
+   "patterns": [
+    "help paying in utah",
+    "utah grants for walk in tub",
+    "who pays for a walk in tub in utah",
+    "utah programs",
+    "financial help utah",
+    "is there help paying for a walk in tub",
+    "help paying for a walk in tub"
+   ],
+   "priority": 1,
+   "answer": "Utah families usually look at VA HISA for veterans, the Utah Medicaid Aging Waiver or New Choices Waiver, USDA Section 504 in rural areas, and their local Area Agency on Aging. Our <a href=\"/paying-for-a-walk-in-tub-utah/\">Utah funding guide</a> lists each one with contacts.",
+   "followups": [
+    "Medicaid waivers in Utah",
+    "Does Medicare help?"
+   ]
+  },
+  {
+   "id": "medicaid",
+   "patterns": [
+    "medicaid waivers in utah",
+    "aging waiver",
+    "new choices waiver",
+    "utah medicaid bathroom",
+    "environmental accessibility adaptations"
+   ],
+   "priority": 1,
+   "answer": "Utah has two Medicaid waivers that can include home changes: the Aging Waiver (65 and older, living at home) and the New Choices Waiver (for people moving home from a nursing facility or assisted living). Read <a href=\"/utah-medicaid-waiver-bathroom-modifications/\">which waiver fits</a>.",
+   "followups": [
+    "Help paying in Utah",
+    "Area Agency on Aging"
+   ]
+  },
+  {
+   "id": "aaa",
+   "patterns": [
+    "area agency on aging",
+    "aging services utah",
+    "mountainland",
+    "weber area agency",
+    "five county",
+    "salt lake county aging"
+   ],
+   "answer": "Every Utah county is served by an Area Agency on Aging. They help with in-home services and can point you to programs. Our <a href=\"/paying-for-a-walk-in-tub-utah/\">funding page</a> lists every one.",
+   "followups": [
+    "Help paying in Utah"
+   ]
+  },
+  {
+   "id": "hard-water",
+   "patterns": [
+    "our hard water",
+    "hard water utah",
+    "water softener",
+    "scale on the tub",
+    "mineral buildup"
+   ],
+   "priority": 1,
+   "answer": "Utah water is hard, so scale builds on the shell, the door seal and jets. Wipe the seal after each bath and run the jet cleaning cycle. Our <a href=\"/utah-hard-water-walk-in-tubs/\">hard water guide</a> has the utility numbers and a care routine.",
+   "followups": [
+    "Air or water jets?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "water-heater",
+   "patterns": [
+    "enough hot water",
+    "water heater big enough",
+    "cold water in winter",
+    "run out of hot water"
+   ],
+   "priority": 1,
+   "answer": "In a Utah winter, water comes in colder, so each bath draws more from the tank. Our <a href=\"/walk-in-tub-installation-utah/#hot-water\">winter hot-water check</a> shows the math, and we look at your heater while planning.",
+   "followups": [
+    "Installation in Utah"
+   ]
+  },
+  {
+   "id": "install-utah",
+   "patterns": [
+    "installation in utah",
+    "utah plumbing license",
+    "who can install",
+    "permit in utah",
+    "install day",
+    "who can install in utah"
+   ],
+   "answer": "In Utah, plumbing work needs a licensed plumbing contractor. Our <a href=\"/walk-in-tub-installation-utah/\">installation guide</a> covers install day, licensing, permits and power for jets.",
+   "followups": [
+    "How do quotes work?",
+    "Lead time?"
+   ]
+  },
+  {
+   "id": "cost-utah",
+   "patterns": [
+    "cost in utah",
+    "what changes the price",
+    "utah price",
+    "how is it priced"
+   ],
+   "answer": "We don't publish installed prices, because each Utah bathroom is different. Our <a href=\"/walk-in-tub-cost-utah/\">cost guide</a> explains what moves a quote up or down. Call {phone} for a free written quote.",
+   "followups": [
+    "How do quotes work?",
+    "Help paying in Utah"
+   ]
+  },
+  {
+   "id": "multigen",
+   "patterns": [
+    "grandkids share the bathroom",
+    "big family one bathroom",
+    "multigenerational",
+    "kids and grandparents",
+    "toddlers need a tub",
+    "my grandkids use the same bathroom",
+    "same bathroom as the kids"
+   ],
+   "priority": 1,
+   "answer": "That's a very Utah question. A walk-in tub works well for a grandparent and older kids, but it is a weaker fit for bathing toddlers. Many families give two bathrooms two jobs. See <a href=\"/shared-family-bathroom-multigenerational-utah/\">One bathroom, three generations</a>.",
+   "followups": [
+    "Enough hot water",
+    "Basement apartment for a parent"
+   ]
+  },
+  {
+   "id": "basement",
+   "patterns": [
+    "basement apartment for a parent",
+    "mother in law apartment",
+    "accessory dwelling unit",
+    "adu utah",
+    "basement bathroom"
+   ],
+   "answer": "Utah law limits how cities can restrict internal accessory dwelling units, which makes basement suites common. Our <a href=\"/basement-apartment-accessible-bathroom-utah/\">basement apartment guide</a> covers the rules and when a basement is or isn't right for a parent.",
+   "followups": [
+    "Grandkids share the bathroom"
+   ]
+  },
+  {
+   "id": "earthquake",
+   "patterns": [
+    "earthquake",
+    "wasatch fault",
+    "strap water heater",
+    "earthquake in the tub",
+    "shaking during a bath"
+   ],
+   "priority": 1,
+   "answer": "A USGS forecast puts the chance of a magnitude 6.75 or larger quake in the Wasatch Front region at 43 percent over 50 years (<a href=\"https://pubs.usgs.gov/publication/fs20163019\" rel=\"noopener\">USGS</a>). If shaking starts in the tub, stay seated, cover your head and hold on. Our <a href=\"/earthquake-ready-bathroom-utah/\">earthquake-ready bathroom checklist</a> covers water heater straps and more.",
+   "followups": [
+    "Second floor tub?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "data",
+   "patterns": [
+    "how many seniors in utah",
+    "older utahns",
+    "utah census",
+    "county data"
+   ],
+   "answer": "Our <a href=\"/utah-older-adults-data/\">older Utahns data page</a> has Census figures for all 29 counties: people 65 and older, disability after 65 and housing age.",
+   "followups": [
+    "Help paying in Utah"
+   ]
+  },
+  {
+   "id": "slc",
+   "patterns": [
+    "salt lake city",
+    "older home in salt lake",
+    "sugar house",
+    "the avenues"
+   ],
+   "answer": "Many Salt Lake City homes are older, which can mean tighter bathrooms and older plumbing. See our <a href=\"/salt-lake-city-walk-in-tubs/\">Salt Lake City guide</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "utah-county",
+   "patterns": [
+    "provo",
+    "orem",
+    "utah county",
+    "lehi"
+   ],
+   "answer": "For Provo, Orem and the rest of Utah County, see our <a href=\"/provo-orem-walk-in-tubs/\">Utah County guide</a>, including local aging services.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "ogden",
+   "patterns": [
+    "ogden",
+    "weber county",
+    "layton",
+    "davis county"
+   ],
+   "answer": "Our <a href=\"/ogden-walk-in-tubs/\">Ogden guide</a> covers older two-story homes in Weber County and the local Area Agency on Aging.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "st-george",
+   "patterns": [
+    "st george",
+    "washington county",
+    "southern utah",
+    "cedar city"
+   ],
+   "answer": "St. George has the oldest population of Utah's large cities, mostly in newer homes. See our <a href=\"/st-george-walk-in-tubs/\">St. George guide</a>.",
+   "followups": [
+    "Our hard water"
+   ]
+  },
+  {
+   "id": "free-quote-utah",
+   "patterns": [
+    "free written quote",
+    "quote form",
+    "send my info",
+    "get a quote online"
+   ],
+   "answer": "You can <a href=\"/free-quote/\">request a free written quote online</a>, call {phone}, or send photos of the bathroom. A factory-certified tech does a full site visit before install.",
+   "followups": [
+    "Send photos?"
+   ]
+  }
+ ]
+}
